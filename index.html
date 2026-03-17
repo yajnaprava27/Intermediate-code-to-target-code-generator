@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Compiler Design Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1><b>Intermediate Code to target code Generator</b></h1>
+
+    <div class="container">
+
+        <label>Enter Expression:</label>
+        <input type="text" id="expression" placeholder="Example: a + b * c - d">
+
+        <p><b>Valid Example:</b> a + b * c - d</p>
+
+        <button onclick="generate()">Generate Code</button>
+        <button onclick="clearOutput()">Clear</button>
+
+        <h2>Three Address Code</h2>
+        <pre id="tac"></pre>
+
+        <h2>Target Code</h2>
+        <pre id="target"></pre>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

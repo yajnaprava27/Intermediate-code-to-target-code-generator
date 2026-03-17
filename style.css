@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Consolas, monospace;
+    color: #00ff9c;
+    text-align: center;
+
+    /* Computer themed background */
+    background: url("https://images.unsplash.com/photo-1518770660439-4636190af475") no-repeat center center/cover;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 30px;
+    margin: 50px auto;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #00ff9c;
+}
+
+h1 {
+    color: #00ff9c;
+    text-shadow: 0 0 10px #00ff9c;
+}
+
+input {
+    width: 60%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: #00ff9c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00cc7a;
+}
+
+pre {
+    background: black;
+    color: #00ff9c;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+pre {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: left;
+    border: 2px solid #00ff9c;
+    min-height: 80px;
+}
